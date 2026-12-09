@@ -1,4 +1,4 @@
-FROM linuxserver/smokeping
+FROM linuxserver/smokeping@sha256:19f8588ebf5669c5b7487c16a8b2694a9c895a70e801709a9f3b8cacddcad9b8
 
 # Embed SmokePing configuration
 COPY smokeping/config/ /config/
